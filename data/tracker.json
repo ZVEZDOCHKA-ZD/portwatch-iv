@@ -6,13 +6,13 @@
   },
   "exe": {
     "status": "released",
-    "expected": "2026-11-23",
-    "expectedAt": "2026-11-23T17:00:00Z",
+    "expected": "2008-04-29",
+    "expectedAt": "2008-04-29T17:00:00Z",
     "timeAnnounced": true,
-    "releasedAt": "2026-11-23T14:36:00Z",
-    "by": "Cyberleek",
-    "note": "Cyberleek posted on Monday, Nov 23 at 15:36 CET (14:36 UTC) that the missing executable is out, about 2.5 hours before its own 18:00 CET deadline. XDA Developers, DSOGaming and other outlets have since reported the release, but none has shown the file is genuine and Rockstar hasn't confirmed the leak. Several projects now run the game's own code, and two report reaching its menus.",
-    "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
+    "releasedAt": "2008-04-29T14:36:00Z",
+    "by": "David Houghton",
+    "note": "David Houghton posted: Why GTA IV is such a big deal for gamers, Rockstar and the games industry in general.",
+    "source": "https://www.gamesradar.com/gta-iv-the-biggest-game-release-in-history/"
   },
   "teamBars": [],
   "news": [
