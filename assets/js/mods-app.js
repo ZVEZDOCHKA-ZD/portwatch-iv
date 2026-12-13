@@ -374,7 +374,7 @@ function renderProject(listed) {
     </section>`;
   } else if (tab === 'ports') {
     tabContent = `<section class="proj-card">
-      <h2>GTA VI PC Port Compatibility</h2>
+      <h2>GTA IV PC Port Compatibility</h2>
       <p class="muted small" style="margin:0 0 12px">Community verdicts from PortWatch Lab testers (3+ answers make a verdict).</p>
       ${worksRow(m, true)}
       <div style="margin-top:14px"><button class="btn" type="button" data-works="${esc(m.id)}">Report whether it worked for you</button></div>
@@ -457,7 +457,7 @@ function renderSubmit() {
   const signedIn = Boolean(state.me?.signedIn);
   root.innerHTML = `<div class="studio-wrap">
     <div class="studio-card">
-      <h1>Submit a GTA VI PC Mod</h1>
+      <h1>Submit a GTA IV PC Mod</h1>
       <div class="studio-rule">
         <b>How submissions &amp; offsite links work:</b>
         <ul style="margin:6px 0 0;padding-left:18px;display:grid;gap:4px">
@@ -509,7 +509,7 @@ function renderMyMods() {
   root.innerHTML = `<div class="studio-wrap">
     <div class="studio-card">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-        <div><h1>My Mods</h1><p class="muted" style="margin:0">Manage your submitted or claimed GTA VI mods and link offsite releases.</p></div>
+        <div><h1>My Mods</h1><p class="muted" style="margin:0">Manage your submitted or claimed GTA IV mods and link offsite releases.</p></div>
         <button type="button" class="btn btn-accent" data-nav="submit">+ Submit a mod</button>
       </div>
       ${!signedIn && state.liveOk ? `<div style="margin-top:16px"><a class="btn primary" href="../api/lab/login?next=/mods/%23my-mods">Sign in to view your mods</a></div>` : `

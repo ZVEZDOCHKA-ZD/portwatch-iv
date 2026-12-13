@@ -256,7 +256,7 @@ export async function runScout(data, opts = {}) {
     }
     if (name === '.github') return { ignore: 'organization profile, not a project' };
     if (empty) return { ignore: 'no real README' };
-    if (!core.isRelevant(meta, readme)) return { ignore: 'off-topic (not about GTA VI or Xbox Series)' };
+    if (!core.isRelevant(meta, readme)) return { ignore: 'off-topic (not about GTA IV or Xbox Series)' };
     return null;
   };
   const applyScreen = (meta, verdict) => {
@@ -397,7 +397,7 @@ export async function runScout(data, opts = {}) {
           addChange('flag', `${e.name} is named in a new DMCA notice (${n.date}).`);
         }
         if (n.gta6 || named.length) {
-          addChange('flag', `New ${/rockstar/i.test(n.path) ? 'Rockstar' : 'Take-Two'} DMCA notice on GitHub (${n.repos.length} repos${n.gta6 ? ', mentions GTA VI' : ''}).`);
+          addChange('flag', `New ${/rockstar/i.test(n.path) ? 'Rockstar' : 'Take-Two'} DMCA notice on GitHub (${n.repos.length} repos${n.gta6 ? ', mentions GTA IV' : ''}).`);
           data.headlines = [{ title: `New ${/rockstar/i.test(n.path) ? 'Rockstar' : 'Take-Two'} DMCA notice filed on GitHub (${n.repos.length} repositories)`, outlet: 'GitHub DMCA log', link: n.url, date: `${n.date}T12:00:00.000Z`, via: 'DMCA watch' }, ...(data.headlines || [])].slice(0, 30);
         }
       }

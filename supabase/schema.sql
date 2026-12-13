@@ -1,4 +1,4 @@
--- PortWatch VI backend: discussion board + anonymous page views + admin dashboard access.
+-- PortWatch IV backend: discussion board + anonymous page views + admin dashboard access.
 -- Run once in the Supabase SQL editor. Safe to re-run.
 
 create extension if not exists pgcrypto with schema extensions;

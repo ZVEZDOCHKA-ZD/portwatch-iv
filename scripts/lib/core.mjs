@@ -354,7 +354,7 @@ export function spamCheck(meta, descCounts) {
 }
 
 const TECH = ['pe loader', 'pe32+', 'imports', 'd3d12', 'd3d12_xs', 'xgameruntime', 'kernelx', 'xmem', 'gdk', 'rdna2', 'rdna 2', 'spir-v', 'spirv', 'dxil', 'hlsl', 'shader', 'recompil', 'relink', 'vulkan', 'directstorage', 'bcpack', 'xma2', 'swizzle', 'tiling', 'unicorn', 'hle', 'iat', 'tls', 'relocation', 'command list', 'descriptor', 'pipeline', 'rpf9', 'ttpf', 'awc', 'bink'];
-// Relevant = clearly about GTA VI, or substantially about Xbox Series/GDK rather than another console.
+// Relevant = clearly about GTA IV, or substantially about Xbox Series/GDK rather than another console.
 // (A single "Xbox Series" mention in, say, an Xbox 360 port's button-prompt list doesn't count.)
 const STRONG_REL = /(gta ?(vi|6)|grand theft auto (vi|6)|leonida|rpf9|cyberle+k)/i;
 const XS_REL = /(scarlett|xbox series|series x\|s|series x|\bgdk\b|game ?core|d3d12_xs|xgameruntime|kernelx|gen9)/gi;
@@ -392,7 +392,7 @@ export function substance(meta, readme = '', commits7d = null) {
   return { score: Math.max(0, Math.min(100, score)), signals, relevant, kind };
 }
 
-// Spot new milestone claims for GTA VI in a README, ignoring negated or future-tense lines.
+// Spot new milestone claims for GTA IV in a README, ignoring negated or future-tense lines.
 const GTA = '(gta ?(vi|6)|grand theft auto (vi|6))';
 const CLAIMS = [
   { milestone: 'stability', re: new RegExp(`${GTA}[^\\n]{0,140}(stable|no crashes|hours without crash)`, 'i') },

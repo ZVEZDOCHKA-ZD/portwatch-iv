@@ -104,7 +104,7 @@ panel?.addEventListener('click', async (ev) => {
   if (b.dataset.copyAi) {
     const m = (data?.submissions || []).find((x) => x.id === b.dataset.copyAi);
     if (!m) return;
-    const prompt = `Audit this GTA VI PC mod submission for malware, credential stealers, obfuscated binaries, online cheating, or copyrighted game files:\nName: ${m.name}\nCategory: ${m.category}\nRepository: ${m.repoUrl}\nSummary: ${m.summary}\nReport any red flags clearly.`;
+    const prompt = `Audit this GTA IV PC mod submission for malware, credential stealers, obfuscated binaries, online cheating, or copyrighted game files:\nName: ${m.name}\nCategory: ${m.category}\nRepository: ${m.repoUrl}\nSummary: ${m.summary}\nReport any red flags clearly.`;
     await navigator.clipboard?.writeText(prompt).catch(() => {});
     const prev = b.textContent;
     b.textContent = 'Copied!';

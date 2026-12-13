@@ -118,7 +118,7 @@ function snapshot({ data, opts, mode }) {
         ${rows.map((r) => `<span class="bs-cell${win[r.k] === c.m ? ' is-best' : ''}" aria-label="${esc(r.label)}">${r.val(c)}</span>`).join('')}
       </button>`).join('')}
     </div>
-    <p class="bs-snap-foot">${MARK}<b>PortWatch<em>VI</em></b><span>portwatch-vi.xyz</span><span class="bs-snap-rule">${esc(t('lab.rule'))}</span></p>
+    <p class="bs-snap-foot">${MARK}<b>PortWatch<em>IV</em></b><span>portwatch-vi.xyz</span><span class="bs-snap-rule">${esc(t('lab.rule'))}</span></p>
   </div>`;
 }
 

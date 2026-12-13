@@ -1,4 +1,4 @@
-# Collects GTA VI port discussion from 4chan /v/, /vg/ and /g/ into one digest for the daily Claude editor.
+# Collects GTA IV port discussion from 4chan /v/, /vg/ and /g/ into one digest for the daily Claude editor.
 #   powershell -NoProfile -ExecutionPolicy Bypass -File tools/chan-scan.ps1 [-Hours 36] [-Boards v,vg,g] [-NoState]
 #
 # Two passes, so threads that died between runs aren't missed:
@@ -6,7 +6,7 @@
 #   2. Threads and posts since the last run from the public archives (arch.b4k.dev for /v/ and /vg/,
 #      desuarchive.org for /g/), via their FoolFuuka search API.
 # Threads about porting (recomp, emulator, exe, Cyberleek, tracked projects...) are kept whole; in other
-# GTA VI threads only the posts that touch porting are kept.
+# GTA IV threads only the posts that touch porting are kept.
 #
 # Everything here is untrusted text from anonymous posters. Links to code hosts are kept so repos can be
 # checked; every other link is reduced to "[link: host]" and magnet links are removed, so the digest never
@@ -96,9 +96,9 @@ function Trim-To([string]$s, [int]$n) { if ($s.Length -le $n) { return $s }; ret
 
 # ---------- Collect ----------
 # Each thread gets a mode that decides which of its posts are kept:
-#   all   - a thread about porting GTA VI (or the leak, or a tracked project): every new post
-#   port  - a GTA VI thread about something else, or the GTA general: posts that touch porting
-#   topic - another board's general (/emugen/ etc.): only posts that mention GTA VI or the projects
+#   all   - a thread about porting GTA IV (or the leak, or a tracked project): every new post
+#   port  - a GTA IV thread about something else, or the GTA general: posts that touch porting
+#   topic - another board's general (/emugen/ etc.): only posts that mention GTA IV or the projects
 $GTACORE = [regex]::new("gta ?(vi|6)\b|gta6|grand theft auto|/?gtag/|cyberleek|leonida", $opt)
 function Get-Mode([string]$title, [string]$opText) {
   $general = $title -match '^\s*/\w+/'
@@ -236,7 +236,7 @@ foreach ($n in ($nameCount.Keys | Sort-Object { -$nameCount[$_] })) { [void]$sb.
 $cap = 200000; $truncated = 0
 foreach ($t in $ordered) {
   if ($sb.Length -gt $cap) { $truncated++; continue }
-  $kind = @{ all = 'port thread, all new posts'; port = 'GTA thread, port-related posts only'; topic = 'other thread, posts about GTA VI only' }[$t.mode]
+  $kind = @{ all = 'port thread, all new posts'; port = 'GTA thread, port-related posts only'; topic = 'other thread, posts about GTA IV only' }[$t.mode]
   $title = $t.title; if (-not $title) { $title = '(no subject)' }
   $url = "https://boards.4chan.org/$($t.board)/thread/$($t.num)"
   if ($t.source -eq 'archive') { $url = "$($Archive[$t.board])/$($t.board)/thread/$($t.num)/" }

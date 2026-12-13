@@ -1,7 +1,7 @@
 // Scoring model shared by the website (assets/js/app.js) and the scout (scripts/).
 // Keep this file dependency-free so it runs unchanged in browsers and in Node.
 //
-// A project's score is "how close is it to playing GTA VI on PC, start to finish", 0-100.
+// A project's score is "how close is it to playing GTA IV on PC, start to finish", 0-100.
 // Getting in is a ladder: each step needs the one before it, and it ends at Playable (50%).
 // Playing well is four tracks side by side (story, rendering, performance, stability),
 // which fill the other 50% once a build is Playable. 100% is the whole game, finished.
@@ -11,7 +11,7 @@
 
 export const MILESTONES = [
   { key: 'groundwork', label: 'Groundwork', at: 0, desc: 'Loader, system libraries, shader translation and graphics layer, built before the executable exists.' },
-  { key: 'loads', label: 'Exe runs', at: 10, desc: "GTA VI's executable is mapped, its imports resolve and its own code starts running." },
+  { key: 'loads', label: 'Exe runs', at: 10, desc: "GTA IV's executable is mapped, its imports resolve and its own code starts running." },
   { key: 'boots', label: 'First frame', at: 20, desc: 'The game draws its first real frames: logos, a loading screen or the intro.' },
   { key: 'menu', label: 'Main menu', at: 30, desc: 'The title screen or first menus are reached and respond to input.' },
   { key: 'world', label: 'In the world', at: 40, desc: 'Story mode loads into the game world and draws it, however broken.' },
@@ -45,7 +45,7 @@ export const TRACKS = [
 // Groundwork parts and their share of the first 10%.
 export const GROUNDWORK = [
   { key: 'loader', label: 'Loader & system libraries', weight: 0.2, desc: 'PE loading plus stand-ins for the console-only DLLs (kernelx, xgameruntime, xmem…).' },
-  { key: 'shaders', label: 'Shader translation', weight: 0.28, desc: "Share of GTA VI's ~26,500 precompiled RDNA2 shaders translated to PC formats (SPIR-V / DXIL)." },
+  { key: 'shaders', label: 'Shader translation', weight: 0.28, desc: "Share of GTA IV's ~26,500 precompiled RDNA2 shaders translated to PC formats (SPIR-V / DXIL)." },
   { key: 'graphics', label: 'Graphics layer', weight: 0.32, desc: 'Xbox D3D12.X → PC D3D12 / Vulkan: devices, command lists, pipelines, draws, present.' },
   { key: 'proven', label: 'Proven on another game', weight: 0.2, desc: 'The same layer already runs a different retail Xbox Series game (menu, in-game…).' },
 ];

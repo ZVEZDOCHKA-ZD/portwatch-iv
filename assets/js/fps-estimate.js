@@ -1,4 +1,4 @@
-// PortWatch fps estimator: how a GTA VI PC build should run on one visitor's PC, worked out from the Lab's real
+// PortWatch fps estimator: how a GTA IV PC build should run on one visitor's PC, worked out from the Lab's real
 // test reports (GET /api/lab/samples). Dependency-free apart from the hardware tables, so it runs in the browser
 // (fps/) and in Node (for checking).
 //

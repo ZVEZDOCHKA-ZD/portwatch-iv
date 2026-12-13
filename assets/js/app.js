@@ -71,7 +71,7 @@ const savedRunsOn = (() => {
 const state = { data: null, lab: [], sort: 'score', rt: '', ...savedRunsOn };
 
 // ---------- Sponsored placements: Instant Gaming ----------
-// The GTA VI deal under the hero's answer and the deals banner between News and the Watchlist. Every link carries
+// The GTA IV deal under the hero's answer and the deals banner between News and the Watchlist. Every link carries
 // the affiliate code and rel="sponsored", and every placement is labelled Sponsored. Kept apart from the race, the
 // scores and the news.
 //
@@ -92,11 +92,11 @@ const PRICE_WAIT_MS = 4000; // past this, the placements render without prices i
 const IG_CDN = 'https://gaming-cdn.com/images/products';
 
 const IG_PRODUCTS = {
-  xbox: { path: '15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/', name: 'Grand Theft Auto VI', plat: 'Xbox Series X|S', short: 'Xbox Series X|S',
+  xbox: { path: '15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/', name: 'Grand Theft Auto IV', plat: 'Xbox Series X|S', short: 'Xbox Series X|S',
     img: `${IG_CDN}/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg` },
-  ps5: { path: '15506-buy-grand-theft-auto-vi-playstation-5-playstation-store/', name: 'Grand Theft Auto VI', plat: 'PlayStation 5', short: 'PS5',
+  ps5: { path: '15506-buy-grand-theft-auto-vi-playstation-5-playstation-store/', name: 'Grand Theft Auto IV', plat: 'PlayStation 5', short: 'PS5',
     img: `${IG_CDN}/15506/380x218/grand-theft-auto-vi-playstation-5-playstation-store-cover.jpg` },
-  ultimate: { path: '23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/', name: 'GTA VI Ultimate Edition', plat: 'Xbox Series X|S',
+  ultimate: { path: '23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/', name: 'GTA IV Ultimate Edition', plat: 'Xbox Series X|S',
     img: `${IG_CDN}/23073/380x218/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg` },
   gtav: { path: '4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/', name: 'GTA V Enhanced', plat: 'PC | Rockstar',
     img: `${IG_CDN}/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg` },
@@ -104,7 +104,7 @@ const IG_PRODUCTS = {
     img: `${IG_CDN}/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg` },
 };
 
-// The GTA VI PS5 key is an EU product: Instant Gaming shows US visitors a 404 for it. They get the PlayStation gift
+// The GTA IV PS5 key is an EU product: Instant Gaming shows US visitors a 404 for it. They get the PlayStation gift
 // card page instead (sponsor's suggestion), which lists the cards for their own store. `link`, not `path`, so the
 // price script leaves it alone; it has no price, so its button reads "Get the key".
 const IG_PSN_CARDS = { link: 'playstation/gift-cards/', name: 'PlayStation Store gift card', plat: 'PlayStation 5', short: 'PSN card',
@@ -280,7 +280,7 @@ async function renderSponsor() {
   style.textContent = SPONSOR_CSS.replace(/__([a-zA-Z]+)/g, (_, key) => k(key));
   document.head.append(style);
 
-  // Hero deal: GTA VI on console, right under the answer.
+  // Hero deal: GTA IV on console, right under the answer.
   if (lede) {
     const btn = (p) => {
       const d = priceOf(p);
@@ -569,7 +569,7 @@ function renderOverall(c) {
   $('#ov-testers').textContent = c?.totals?.testers != null ? c.totals.testers.toLocaleString(locale()) : '-';
   $('#ov-builds').textContent = `${ranked.length}`;
 
-  // "Does GTA VI run on PC yet?": not until someone can play it; mostly once it plays well; yes when it's complete.
+  // "Does GTA IV run on PC yet?": not until someone can play it; mostly once it plays well; yes when it's complete.
   const answer = furthest?.key === 'complete' ? 'yes' : score >= 75 ? 'mostly' : furthest?.key === 'playable' ? 'sortOf' : 'notYet';
   $('#answer').textContent = t(`answer.${answer}`);
 

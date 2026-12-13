@@ -119,7 +119,7 @@ export class Behaviour {
 
 // ---------- prompts ----------
 
-const ABOUT = `You moderate chat in the PortWatch Lab, a community server on Fluxer (a chat app like Discord). PortWatch tracks fan-made PC ports of GTA VI; in the Lab, members test those builds on their own PCs and report how they ran. Members write in English and in other languages, and there are channels for several languages: apply the same rules in every language, including slang, leetspeak and deliberate misspellings.`;
+const ABOUT = `You moderate chat in the PortWatch Lab, a community server on Fluxer (a chat app like Discord). PortWatch tracks fan-made PC ports of GTA IV; in the Lab, members test those builds on their own PCs and report how they ran. Members write in English and in other languages, and there are channels for several languages: apply the same rules in every language, including slang, leetspeak and deliberate misspellings.`;
 
 const SCREEN = `${ABOUT}
 

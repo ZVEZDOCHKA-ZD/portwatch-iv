@@ -6,7 +6,7 @@
 import { esc, NEWS_ID_RE, articlePath, coverHtml, newsTime, byNewest, noticesHtml } from '../../assets/js/news-shared.js';
 
 export const SITE_URL = 'https://portwatch-vi.xyz/';
-const SITE_NAME = 'PortWatch VI';
+const SITE_NAME = 'PortWatch IV';
 const SOCIAL_IMAGE = `${SITE_URL}assets/img/social-miami.jpg`;
 // IndexNow lets Bing, Yandex and others know a URL changed, without an account. The key is public by
 // design: it's served as <key>.txt so the search engines can check the ping came from this site.
@@ -66,7 +66,7 @@ function shell({ title, description, canonical, ogType = 'website', image, image
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" type="application/rss+xml" title="PortWatch VI news" href="${SITE_URL}news/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="PortWatch IV news" href="${SITE_URL}news/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -77,9 +77,9 @@ function shell({ title, description, canonical, ogType = 'website', image, image
 <body class="page-news">
   <header class="nav is-scrolled">
     <div class="wrap nav-inner">
-      <a class="brand" href="../" aria-label="PortWatch VI home">
+      <a class="brand" href="../" aria-label="PortWatch IV home">
         ${BRAND}
-        <span>PortWatch<b>VI</b></span>
+        <span>PortWatch<b>IV</b></span>
       </a>
       <nav class="nav-links" aria-label="Sections">
         <a href="../#race">Race</a>
@@ -96,11 +96,11 @@ ${main}
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>
-        <a class="brand brand-sm" href="../"><span>PortWatch<b>VI</b></span></a>
+        <a class="brand brand-sm" href="../"><span>PortWatch<b>IV</b></span></a>
         <p>Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. No game files, keys or executables are hosted or linked here.</p>
       </div>
       <div class="footer-meta">
-        <p><a href="../">Does GTA VI run on PC yet? See the live tracker.</a></p>
+        <p><a href="../">Does GTA IV run on PC yet? See the live tracker.</a></p>
         <p><a href="feed.xml">News RSS feed</a></p>
       </div>
     </div>
@@ -164,7 +164,7 @@ function articlePage(n, others) {
     : n.by === 'announcement' ? 'An announcement from PortWatch about the site itself.'
     : 'Written by PortWatch from the linked sources.';
   const more = others.slice(0, 6);
-  const main = `    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">PortWatch VI</a><span aria-hidden="true">/</span><a href="./">News</a></nav>
+  const main = `    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">PortWatch IV</a><span aria-hidden="true">/</span><a href="./">News</a></nav>
     <article class="reader reader-page">
       ${media(n)}
       <div class="reader-inner">
@@ -206,21 +206,21 @@ ${more.length ? `    <section class="more-news" aria-labelledby="more-title">
 
 function archivePage(news) {
   const url = `${SITE_URL}news/`;
-  const description = 'Every PortWatch VI story about the leaked GTA VI build and PC ports: takedowns, legal news, scams and real port milestones, with links to the original reporting.';
+  const description = 'Every PortWatch IV story about the leaked GTA IV build and PC ports: takedowns, legal news, scams and real port milestones, with links to the original reporting.';
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'PortWatch VI news',
+    name: 'PortWatch IV news',
     description,
     url,
     isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL },
     mainEntity: { '@type': 'ItemList', itemListElement: news.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: articleUrl(n) })) },
   };
-  const main = `    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">PortWatch VI</a><span aria-hidden="true">/</span><span>News</span></nav>
+  const main = `    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">PortWatch IV</a><span aria-hidden="true">/</span><span>News</span></nav>
     <div class="section-head">
       <div>
         <p class="kicker">What's happening</p>
-        <h1 class="page-title">GTA VI on PC: the news</h1>
+        <h1 class="page-title">GTA IV on PC: the news</h1>
         <p class="sub">The moves that matter around the leak: takedowns, confirmed leaks, legal news and scams. Short summaries in our own words, with links to the original reporting.</p>
       </div>
       <a class="more-link" href="feed.xml">RSS feed</a>
@@ -228,7 +228,7 @@ function archivePage(news) {
     <div class="archive">${news.map((n) => card(n, false)).join('') || '\n      <p class="empty">No stories yet.</p>'}
     </div>`;
   return shell({
-    title: `GTA VI on PC news: leaks, takedowns and port progress · ${SITE_NAME}`,
+    title: `GTA IV on PC news: leaks, takedowns and port progress · ${SITE_NAME}`,
     description,
     canonical: url,
     image: SOCIAL_IMAGE,
@@ -255,9 +255,9 @@ function rssFeed(news, updated) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>PortWatch VI news</title>
+  <title>PortWatch IV news</title>
   <link>${SITE_URL}news/</link>
-  <description>Takedowns, leaks, legal news, scams and real progress on running GTA VI on PC.</description>
+  <description>Takedowns, leaks, legal news, scams and real progress on running GTA IV on PC.</description>
   <language>en</language>
   <lastBuildDate>${new Date(updated || Date.now()).toUTCString()}</lastBuildDate>
   <atom:link href="${SITE_URL}news/feed.xml" rel="self" type="application/rss+xml"/>

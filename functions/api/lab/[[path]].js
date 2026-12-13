@@ -658,7 +658,7 @@ async function unendorse(req, env, user) {
 // the button on the page.
 const FLAG_REASONS = {
   fake: 'Fake or a joke', copy: 'A copy of another build', lure: 'Malware or a download lure',
-  'not-gta': 'Not a GTA VI build', dead: 'Abandoned or broken repository',
+  'not-gta': 'Not a GTA IV build', dead: 'Abandoned or broken repository',
 };
 const STAFF_CHANNEL = (env) => env.LAB_STAFF_CHANNEL || '1576685598259810306'; // #mod-log
 

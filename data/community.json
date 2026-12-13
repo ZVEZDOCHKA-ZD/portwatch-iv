@@ -2946,8 +2946,8 @@
       }
     },
     "victorynvidialinux": {
-      "name": "LINUX-NVIDIA-VI",
-      "repo": "kc01-8/LINUX-NVIDIA-VI",
+      "name": "LINUX-NVIDIA-IV",
+      "repo": "kc01-8/LINUX-NVIDIA-IV",
       "effortId": null,
       "status": "retired",
       "siteScore": null,
@@ -5674,8 +5674,8 @@
       }
     },
     "linux-nvidia-vi": {
-      "name": "LINUX-NVIDIA-VI",
-      "repo": "kc01-8/LINUX-NVIDIA-VI",
+      "name": "LINUX-NVIDIA-IV",
+      "repo": "kc01-8/LINUX-NVIDIA-IV",
       "effortId": null,
       "status": "retired",
       "siteScore": null,
@@ -10070,8 +10070,8 @@
       }
     },
     "flint-vi": {
-      "name": "Flint-VI",
-      "repo": "VexFlint/Flint-VI",
+      "name": "Flint-IV",
+      "repo": "VexFlint/Flint-IV",
       "effortId": null,
       "status": "testing",
       "siteScore": null,
@@ -10224,8 +10224,8 @@
       }
     },
     "gta-vi-port-lator": {
-      "name": "GTA-VI-PORT-LATOR",
-      "repo": "liam281648-web/GTA-VI-PORT-LATOR",
+      "name": "GTA-IV-PORT-LATOR",
+      "repo": "liam281648-web/GTA-IV-PORT-LATOR",
       "effortId": null,
       "status": "testing",
       "siteScore": null,

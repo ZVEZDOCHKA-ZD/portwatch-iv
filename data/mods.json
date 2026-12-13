@@ -34,7 +34,7 @@
    "gh": {
     "fullName": "larbob1/Lards-Speedometer-",
     "description": "",
-    "lead": "A free, open-source, customizable speedometer for Grand Theft Auto VI story mode, written in C++17 and designed for Windows and Proton.",
+    "lead": "A free, open-source, customizable speedometer for Grand Theft Auto IV story mode, written in C++17 and designed for Windows and Proton.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/95984211?v=4",
     "stars": 0,
@@ -65,8 +65,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "Zockernext/leonida-patrol",
-    "description": "Police mod for GTA VI: duty, dispatch radio, traffic stops, pursuits and arrests. Luau script for VISE.",
-    "lead": "Leonida Patrol makes you a patrol officer in GTA VI. You pick your own stations, the radio crackles with calls, your officer answers in real Florida Highway Patrol 10-codes, and every stop ends with a call you have to get right: ticket, arrest or let them…",
+    "description": "Police mod for GTA IV: duty, dispatch radio, traffic stops, pursuits and arrests. Luau script for VISE.",
+    "lead": "Leonida Patrol makes you a patrol officer in GTA IV. You pick your own stations, the radio crackles with calls, your officer answers in real Florida Highway Patrol 10-codes, and every stop ends with a call you have to get right: ticket, arrest or let them…",
     "image": "https://raw.githubusercontent.com/Zockernext/leonida-patrol/main/.github/banner-skyline.jpg",
     "avatar": "https://avatars.githubusercontent.com/u/113124644?v=4",
     "stars": 0,
@@ -101,7 +101,7 @@
    "gh": {
     "fullName": "kunaiss/GTA-6-Custom-Radio-Station",
     "description": "Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever you want and more!",
-    "lead": "Your own radio station on GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).",
+    "lead": "Your own radio station on GTA IV's radio wheel (PC, game version 1.0.2.1, VISE).",
     "image": "https://raw.githubusercontent.com/kunaiss/GTA-6-Custom-Radio-Station/main/docs/screenshot.png",
     "avatar": "https://avatars.githubusercontent.com/u/259974046?v=4",
     "stars": 35,
@@ -170,8 +170,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "HUKZSH/Dispatch-Life",
-    "description": "Jobs, car showrooms and a garage for GTA VI story mode on Larp. One DLL, menu on F4.",
-    "lead": "Jobs, car showrooms and a garage for GTA VI story mode on Larp. Made by HUKZSH.",
+    "description": "Jobs, car showrooms and a garage for GTA IV story mode on Larp. One DLL, menu on F4.",
+    "lead": "Jobs, car showrooms and a garage for GTA IV story mode on Larp. Made by HUKZSH.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/367580178?v=4",
     "stars": 3,
@@ -205,8 +205,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "Sylvester404/VICEHUSTLING",
-    "description": "VICEHUSTLING: a drug dealing mod for GTA VI story mode. Buy from the Plug, break it down in a kitchen, sell to customers who text you, and fight rival gangs for corners. Uses the game's own phone, prompts, police and gangs. Needs VISE 0.3.2+ on game build 1.0.2.1. Beta.",
-    "lead": "VICEHUSTLING: a drug dealing mod for GTA VI story mode. Buy from the Plug, break it down in a kitchen, sell to customers who text you, and fight rival gangs for corners. Uses the game's own phone, prompts, police and gangs. Needs VISE 0.3.2+ on game build…",
+    "description": "VICEHUSTLING: a drug dealing mod for GTA IV story mode. Buy from the Plug, break it down in a kitchen, sell to customers who text you, and fight rival gangs for corners. Uses the game's own phone, prompts, police and gangs. Needs VISE 0.3.2+ on game build 1.0.2.1. Beta.",
+    "lead": "VICEHUSTLING: a drug dealing mod for GTA IV story mode. Buy from the Plug, break it down in a kitchen, sell to customers who text you, and fight rival gangs for corners. Uses the game's own phone, prompts, police and gangs. Needs VISE 0.3.2+ on game build…",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/230716144?v=4",
     "stars": 4,
@@ -264,8 +264,8 @@
   },
   {
    "id": "vi-stance",
-   "name": "VI-Stance",
-   "repo": "embrayage/VI-Stance",
+   "name": "IV-Stance",
+   "repo": "embrayage/IV-Stance",
    "category": "fun",
    "also": [],
    "listedAt": "2026-12-11T19:12:01.671Z",
@@ -274,7 +274,7 @@
    "works": [],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "embrayage/VI-Stance",
+    "fullName": "embrayage/IV-Stance",
     "description": "Experimental VISE plugin: independent front/rear ride height and track width, with profiles by model and license plate.",
     "lead": "Independent front/rear ride height, track width and camber, with a dedicated UI.",
     "image": null,
@@ -314,7 +314,7 @@
    "gh": {
     "fullName": "Luckyyx02/After-Hours-Save-Editor",
     "description": "",
-    "lead": "After Hours Save Lab A local Windows editor for GTA VI PC-port saves. Open a save · Edit supported data · Export a separate PC-port ZIP",
+    "lead": "After Hours Save Lab A local Windows editor for GTA IV PC-port saves. Open a save · Edit supported data · Export a separate PC-port ZIP",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/362538872?v=4",
     "stars": 2,
@@ -356,8 +356,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "itzdaimy/LeonidaCord",
-    "description": "Discord presence for GTA VI PC",
-    "lead": "LeonidaCord shows Grand Theft Auto VI on your Discord profile when you play through LarpCity on Windows. Set it up once, then use your usual Series X or Series S launcher. Discord shows the game title, artwork, and how long you've been playing.",
+    "description": "Discord presence for GTA IV PC",
+    "lead": "LeonidaCord shows Grand Theft Auto IV on your Discord profile when you play through LarpCity on Windows. Set it up once, then use your usual Series X or Series S launcher. Discord shows the game title, artwork, and how long you've been playing.",
     "image": "https://raw.githubusercontent.com/itzdaimy/LeonidaCord/main/documentation/images/showcase/cover1.png",
     "avatar": "https://avatars.githubusercontent.com/u/188210283?v=4",
     "stars": 1,
@@ -399,7 +399,7 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "ssyst3mfr/leonida-undead",
-    "description": "Zombie wave mode for GTA VI story mode — rounds, shop, 3D mystery box, power-ups. Mode zombie pour GTA VI.",
+    "description": "Zombie wave mode for GTA IV story mode — rounds, shop, 3D mystery box, power-ups. Mode zombie pour GTA IV.",
     "lead": "Recorded on an earlier test build (French interface, extra test menu). · Enregistré sur une version de test antérieure (interface en français, menu de test).",
     "image": "https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/banner.png",
     "avatar": "https://avatars.githubusercontent.com/u/164231096?v=4",
@@ -449,8 +449,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "affifuddin-hazam/persistent-bodyguard",
-    "description": "Bodyguards that stay with you in GTA VI: hired, posted and remembered across loads (larp + ViceHook)",
-    "lead": "Bodyguards that stay with you in GTA VI: hired, posted and remembered across loads.",
+    "description": "Bodyguards that stay with you in GTA IV: hired, posted and remembered across loads (larp + ViceHook)",
+    "lead": "Bodyguards that stay with you in GTA IV: hired, posted and remembered across loads.",
     "image": "https://raw.githubusercontent.com/affifuddin-hazam/persistent-bodyguard/main/art/bodyguard-logo.png",
     "avatar": "https://avatars.githubusercontent.com/u/128473486?v=4",
     "stars": 1,
@@ -594,8 +594,8 @@
   },
   {
    "id": "vi-mp-vi-mp",
-   "name": "VI-MP",
-   "repo": "elaaabozak/VI-MP",
+   "name": "IV-MP",
+   "repo": "elaaabozak/IV-MP",
    "category": "multiplayer",
    "also": [],
    "listedAt": "2026-12-11T18:25:48.703Z",
@@ -604,8 +604,8 @@
    "works": [],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "elaaabozak/VI-MP",
-    "description": "VI-MP Source - Release : https://github.com/elaaabozak/VI-AIO",
+    "fullName": "elaaabozak/IV-MP",
+    "description": "IV-MP Source - Release : https://github.com/elaaabozak/IV-AIO",
     "lead": "Unofficial fan project. Not affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive. No game files here.",
     "image": "https://github.com/user-attachments/assets/1508dc4f-4a6b-4a58-be1a-66da587e5951",
     "avatar": "https://avatars.githubusercontent.com/u/367114284?v=4",
@@ -858,7 +858,7 @@
    "gh": {
     "fullName": "Cosatal/Own-Radio",
     "description": "",
-    "lead": "Own Radio adds a new station to the GTA VI in-car radio wheel. When you tune to it, the game mutes that station’s built-in audio and plays music files from a folder on your PC inside the game process (Windows Media Foundation). Nothing else opens.",
+    "lead": "Own Radio adds a new station to the GTA IV in-car radio wheel. When you tune to it, the game mutes that station’s built-in audio and plays music files from a folder on your PC inside the game process (Windows Media Foundation). Nothing else opens.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/88252370?v=4",
     "stars": 0,
@@ -900,8 +900,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "TheImZguy/IMZMapEditor",
-    "description": "Map editor for GTA VI on PC: place props, vehicles and peds with a free camera, keyboard, mouse or controller.",
-    "lead": "A map editor for GTA VI (game build 1.0.2.1), as a ViceHook plugin. Tested with ViceHook 0.3.2; it uses only calls that ViceHook 0.2.1 to 0.5.0 all have.",
+    "description": "Map editor for GTA IV on PC: place props, vehicles and peds with a free camera, keyboard, mouse or controller.",
+    "lead": "A map editor for GTA IV (game build 1.0.2.1), as a ViceHook plugin. Tested with ViceHook 0.3.2; it uses only calls that ViceHook 0.2.1 to 0.5.0 all have.",
     "image": "https://raw.githubusercontent.com/TheImZguy/IMZMapEditor/main/images/banner.png",
     "avatar": "https://avatars.githubusercontent.com/u/214761898?v=4",
     "stars": 1,
@@ -943,8 +943,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "itzdaimy/Ringtone6",
-    "description": "GTA VI / 6 Ringtone changer",
-    "lead": "Ringtone6 sets your own audio as the default ringtone on the in-game phone in Grand Theft Auto VI. Pick a WAV or MP3 file in a small Windows app, start the game, and the phone rings with your sound.",
+    "description": "GTA IV / 6 Ringtone changer",
+    "lead": "Ringtone6 sets your own audio as the default ringtone on the in-game phone in Grand Theft Auto IV. Pick a WAV or MP3 file in a small Windows app, start the game, and the phone rings with your sound.",
     "image": "https://raw.githubusercontent.com/itzdaimy/Ringtone6/main/documentation/images/ringtone6-window.png",
     "avatar": "https://avatars.githubusercontent.com/u/188210283?v=4",
     "stars": 2,
@@ -1160,14 +1160,14 @@
     },
     {
      "build": "flint-vi",
-     "name": "Flint-VI",
+     "name": "Flint-IV",
      "yes": 1,
      "n": 1,
      "dev": true
     },
     {
      "build": "gta-vi-port-lator",
-     "name": "GTA-VI-PORT-LATOR",
+     "name": "GTA-IV-PORT-LATOR",
      "yes": 1,
      "n": 1,
      "dev": true
@@ -1406,7 +1406,7 @@
    "gh": {
     "fullName": "grass-mp/grass",
     "description": "",
-    "lead": "A multiplayer platform for GTA VI: run your own server, build your own game modes",
+    "lead": "A multiplayer platform for GTA IV: run your own server, build your own game modes",
     "image": "https://raw.githubusercontent.com/grass-mp/grass/main/docs/assets/logo.png",
     "avatar": "https://avatars.githubusercontent.com/u/367551882?v=4",
     "stars": 2,
@@ -1505,7 +1505,7 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "JAlquezar/ScarlettLauncher",
-    "description": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-op server browser (actively developed early release).",
+    "description": "Open-source Windows (.NET 8) launcher for GTA IV PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-op server browser (actively developed early release).",
     "lead": "Desktop launcher for Windows that installs, updates, and launches open-source compatibility runners (starting with LarpCity and extensible via a configurable multi-port catalog). Scarlett Launcher never includes, downloads, or distributes any game files: it…",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/69920656?v=4",
@@ -1643,8 +1643,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "DerpyLeader/SixM",
-    "description": "SixM: open-source GTA VI (GTA 6) multiplayer framework. Lua-scripted dedicated server and resources, FiveM-style. Pre-alpha: no in-game client yet.",
-    "lead": "An open-source multiplayer framework for GTA VI (GTA 6): a dedicated server, a Lua resource system and a client, with gameplay written as scripts. What FiveM is to GTA V, SixM aims to be for GTA VI. In development: nothing runs inside the game yet.",
+    "description": "SixM: open-source GTA IV (GTA 6) multiplayer framework. Lua-scripted dedicated server and resources, FiveM-style. Pre-alpha: no in-game client yet.",
+    "lead": "An open-source multiplayer framework for GTA IV (GTA 6): a dedicated server, a Lua resource system and a client, with gameplay written as scripts. What FiveM is to GTA V, SixM aims to be for GTA IV. In development: nothing runs inside the game yet.",
     "image": "https://raw.githubusercontent.com/DerpyLeader/SixM/main/assets/banner.svg",
     "avatar": "https://avatars.githubusercontent.com/u/50760775?v=4",
     "stars": 35,
@@ -1691,7 +1691,7 @@
    "gh": {
     "fullName": "crxhvrd/simplecameraVI",
     "description": "Port of GTA 5 Simple Camera for VISE & ViceHook frameworks",
-    "lead": "A free camera and camera-sequence tool, as a plugin for ViceHook or VISE (VI Script Extender). A port of Simple Camera.",
+    "lead": "A free camera and camera-sequence tool, as a plugin for ViceHook or VISE (IV Script Extender). A port of Simple Camera.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/176632764?v=4",
     "stars": 3,
@@ -1774,7 +1774,7 @@
    "gh": {
     "fullName": "LarxGames/Larxing",
     "description": "",
-    "lead": "Grand Theft Auto VI – Custom Port Edition",
+    "lead": "Grand Theft Auto IV – Custom Port Edition",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/365343731?v=4",
     "stars": 1,
@@ -1797,8 +1797,8 @@
   },
   {
    "id": "gta-vi-spotify-radio",
-   "name": "GTA VI Spotify Radio",
-   "repo": "c4k3ss/GTA-VI-Spotify-Radio",
+   "name": "GTA IV Spotify Radio",
+   "repo": "c4k3ss/GTA-IV-Spotify-Radio",
    "category": "other",
    "also": [],
    "listedAt": "2026-12-10T20:49:15.772Z",
@@ -1821,10 +1821,10 @@
    ],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "c4k3ss/GTA-VI-Spotify-Radio",
-    "description": "Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio (larp mod)",
-    "lead": "Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio",
-    "image": "https://raw.githubusercontent.com/c4k3ss/GTA-VI-Spotify-Radio/main/logo.png",
+    "fullName": "c4k3ss/GTA-IV-Spotify-Radio",
+    "description": "Your Spotify as a real station on GTA IV's radio wheel, played through the game's own audio (larp mod)",
+    "lead": "Your Spotify as a real station on GTA IV's radio wheel, played through the game's own audio",
+    "image": "https://raw.githubusercontent.com/c4k3ss/GTA-IV-Spotify-Radio/main/logo.png",
     "avatar": "https://avatars.githubusercontent.com/u/77441265?v=4",
     "stars": 2,
     "forks": 0,
@@ -1846,8 +1846,8 @@
   },
   {
    "id": "vi-larp-ued-vvc-unlocker",
-   "name": "VI Larp UED VVC Unlocker",
-   "repo": "Qu34tin/VI-Larp-UED-VVC-Unlocker",
+   "name": "IV Larp UED VVC Unlocker",
+   "repo": "Qu34tin/IV-Larp-UED-VVC-Unlocker",
    "category": "hooks",
    "also": [],
    "listedAt": "2026-12-10T14:04:37.628Z",
@@ -1927,10 +1927,10 @@
    ],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "Qu34tin/VI-Larp-UED-VVC-Unlocker",
+    "fullName": "Qu34tin/IV-Larp-UED-VVC-Unlocker",
     "description": "Windows installer for Gimzzy-Larp and CNF Larp XInput DLL folders, with backup and restore. No game files, code, or assets.",
     "lead": "One-click unlocker for Gimzzy-Larp, CNF Larp, LarpCity, larp-amd and MiniXS/MiniVI — Ultimate Edition + Vintage Vice City Pack, with controller support.",
-    "image": "https://raw.githubusercontent.com/Qu34tin/VI-Larp-UED-VVC-Unlocker/main/assets/banner.svg",
+    "image": "https://raw.githubusercontent.com/Qu34tin/IV-Larp-UED-VVC-Unlocker/main/assets/banner.svg",
     "avatar": "https://avatars.githubusercontent.com/u/346590537?v=4",
     "stars": 33,
     "forks": 1,
@@ -1946,7 +1946,7 @@
      "ultimate-edition",
      "vice-city"
     ],
-    "homepage": "https://qu34tin.github.io/VI-Larp-UED-VVC-Unlocker/",
+    "homepage": "https://qu34tin.github.io/IV-Larp-UED-VVC-Unlocker/",
     "archived": false,
     "release": {
      "tag": "v2.0.1",
@@ -1979,7 +1979,7 @@
    "gh": {
     "fullName": "paulohenriquekavasouza/vicenativeels",
     "description": "",
-    "lead": "ELS-style control of the emergency lights and siren for GTA VI, built on the game's own lightbar and siren systems. In a police car, ambulance or fire truck: lights only, siren on or muted, flash patterns, siren tones, the manual wind-up, the horn over the…",
+    "lead": "ELS-style control of the emergency lights and siren for GTA IV, built on the game's own lightbar and siren systems. In a police car, ambulance or fire truck: lights only, siren on or muted, flash patterns, siren tones, the manual wind-up, the horn over the…",
     "image": "https://raw.githubusercontent.com/paulohenriquekavasouza/vicenativeels/main/docs/panel.png",
     "avatar": "https://avatars.githubusercontent.com/u/80009171?v=4",
     "stars": 7,
@@ -2002,7 +2002,7 @@
   },
   {
    "id": "worldsmith-trainer-vi",
-   "name": "WorldSmith Trainer VI",
+   "name": "WorldSmith Trainer IV",
    "repo": "WorldSmithVI/WorldSmithTrainerVI",
    "category": "menus",
    "also": [],
@@ -2112,8 +2112,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "iMex6K/FlyingCarsGTAVI",
-    "description": "The San Andreas flying cars cheat for GTA VI. Call CJ and take off.",
-    "lead": "Call CJ to activate flying cars. The flying cars cheat from GTA San Andreas, brought to GTA VI.",
+    "description": "The San Andreas flying cars cheat for GTA IV. Call CJ and take off.",
+    "lead": "Call CJ to activate flying cars. The flying cars cheat from GTA San Andreas, brought to GTA IV.",
     "image": "https://raw.githubusercontent.com/iMex6K/FlyingCarsGTAVI/main/docs/images/banner.jpg",
     "avatar": "https://avatars.githubusercontent.com/u/126696094?v=4",
     "stars": 2,
@@ -2218,7 +2218,7 @@
    "gh": {
     "fullName": "xdyujx/vise-skate",
     "description": "",
-    "lead": "Skate 3 skateboarding in GTA VI (story mode, offline): a VISE plugin (vise-skate.asi) that runs SK8V's Skate 3 engine runtime (SkateVRuntime.dll, vendored with our GTA VI changes in runtime/ and built by setup.ps1) inside the game. You ride Skate 3's…",
+    "lead": "Skate 3 skateboarding in GTA IV (story mode, offline): a VISE plugin (vise-skate.asi) that runs SK8V's Skate 3 engine runtime (SkateVRuntime.dll, vendored with our GTA IV changes in runtime/ and built by setup.ps1) inside the game. You ride Skate 3's…",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/367189253?v=4",
     "stars": 10,
@@ -2241,7 +2241,7 @@
   },
   {
    "id": "gta-vi-achievements",
-   "name": "GTA VI Achievements",
+   "name": "GTA IV Achievements",
    "repo": "Sumo1433/larp-achievements",
    "category": "other",
    "also": [],
@@ -2320,7 +2320,7 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "kingsupreme89/ZoeLife",
-    "description": "ZoeLife: GTA VI single-player mod. Corners, turf, crew and the Trap Phone.",
+    "description": "ZoeLife: GTA IV single-player mod. Corners, turf, crew and the Trap Phone.",
     "lead": "Run corners, hold blocks, build a crew and work the Trap Phone. Story mode only — the core refuses to run online.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/209900048?v=4",
@@ -2396,7 +2396,7 @@
    "gh": {
     "fullName": "danik546783/LeonidaNet",
     "description": "",
-    "lead": "Windows-лаунчер для совместной игры в GTA VI. Установите Vodka или Larp с модом Menyoo DX12, посмотрите, на каком сервере уже играют друзья, и запустите игру в их комнате. Распакованные игровые данные GTA VI понадобятся отдельно.",
+    "lead": "Windows-лаунчер для совместной игры в GTA IV. Установите Vodka или Larp с модом Menyoo DX12, посмотрите, на каком сервере уже играют друзья, и запустите игру в их комнате. Распакованные игровые данные GTA IV понадобятся отдельно.",
     "image": "https://raw.githubusercontent.com/danik546783/LeonidaNet/main/assets/banner.png",
     "avatar": "https://avatars.githubusercontent.com/u/184669308?v=4",
     "stars": 3,
@@ -2435,8 +2435,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "OpenTurkishLarp/larp-turkce",
-    "description": "GTA VI — larp (LarpCity) Türkçe paketi: Türkçe metin, başlıklarda Türkçe harfler, klavye/fare düzeltmeleri, kurulum. Oyun dosyası içermez.",
-    "lead": "larp (LarpCity) (GTA VI'nin Xbox Series sürümünü Windows'ta çalıştıran açık kaynak proje) için Türkçe paket. Bu depo larp'ın bir çatalıdır; larp'ın kodu ve bizim değişikliklerimiz aynı lisansla (GPL-3.0) burada.",
+    "description": "GTA IV — larp (LarpCity) Türkçe paketi: Türkçe metin, başlıklarda Türkçe harfler, klavye/fare düzeltmeleri, kurulum. Oyun dosyası içermez.",
+    "lead": "larp (LarpCity) (GTA IV'nin Xbox Series sürümünü Windows'ta çalıştıran açık kaynak proje) için Türkçe paket. Bu depo larp'ın bir çatalıdır; larp'ın kodu ve bizim değişikliklerimiz aynı lisansla (GPL-3.0) burada.",
     "image": "https://raw.githubusercontent.com/OpenTurkishLarp/larp-turkce/turkce/turkce/gorseller/baslatici.png",
     "avatar": "https://avatars.githubusercontent.com/u/367134933?v=4",
     "stars": 3,
@@ -2554,8 +2554,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "jimokulou2-ops/gamesub-overlay",
-    "description": "Standalone GTA VI audio-fingerprint subtitle overlay built on the GameSub / LocalizationPlus backend (GPL-3.0)",
-    "lead": "Understand every line the game throws at you. Real-time subtitles for GTA VI on PC: radio and podcasts, songs, pedestrians and the police radio.",
+    "description": "Standalone GTA IV audio-fingerprint subtitle overlay built on the GameSub / LocalizationPlus backend (GPL-3.0)",
+    "lead": "Understand every line the game throws at you. Real-time subtitles for GTA IV on PC: radio and podcasts, songs, pedestrians and the police radio.",
     "image": "https://raw.githubusercontent.com/jimokulou2-ops/gamesub-overlay/main/docs/images/podcast.webp",
     "avatar": "https://avatars.githubusercontent.com/u/275679845?v=4",
     "stars": 10,
@@ -2583,8 +2583,8 @@
   },
   {
    "id": "vi-mp",
-   "name": "VI:MP",
-   "repo": "bcortezf/VI-MP",
+   "name": "IV:MP",
+   "repo": "bcortezf/IV-MP",
    "category": "multiplayer",
    "also": [],
    "listedAt": "2026-12-10T11:40:48.922Z",
@@ -2619,10 +2619,10 @@
    ],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "bcortezf/VI-MP",
-    "description": "VI:MP: a multiplayer mode for GTA VI under larp, with dedicated servers and FiveM-style Lua resources. Fan project, early and experimental.",
-    "lead": "A multiplayer mode for GTA VI (Xbox Series 1.0.2.1) running under larp, in the spirit of FiveM and alt:V: a dedicated server that holds the players, and a client plugin in each game. The goal is to run FiveM resources (fxmanifest.lua, server.cfg, Lua client…",
-    "image": "https://raw.githubusercontent.com/bcortezf/VI-MP/main/design/screenshots/banner.png",
+    "fullName": "bcortezf/IV-MP",
+    "description": "IV:MP: a multiplayer mode for GTA IV under larp, with dedicated servers and FiveM-style Lua resources. Fan project, early and experimental.",
+    "lead": "A multiplayer mode for GTA IV (Xbox Series 1.0.2.1) running under larp, in the spirit of FiveM and alt:V: a dedicated server that holds the players, and a client plugin in each game. The goal is to run FiveM resources (fxmanifest.lua, server.cfg, Lua client…",
+    "image": "https://raw.githubusercontent.com/bcortezf/IV-MP/main/design/screenshots/banner.png",
     "avatar": "https://avatars.githubusercontent.com/u/51462063?v=4",
     "stars": 7,
     "forks": 0,
@@ -2710,14 +2710,14 @@
     },
     {
      "build": "flint-vi",
-     "name": "Flint-VI",
+     "name": "Flint-IV",
      "yes": 1,
      "n": 1,
      "dev": true
     },
     {
      "build": "gta-vi-port-lator",
-     "name": "GTA-VI-PORT-LATOR",
+     "name": "GTA-IV-PORT-LATOR",
      "yes": 1,
      "n": 1,
      "dev": true
@@ -2796,8 +2796,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "realBritakee/Kira-Launcher",
-    "description": "Kira Launcher: a Windows launcher for the community PC runtimes of GTA VI",
-    "lead": "A Windows launcher for the community PC runtimes of Grand Theft Auto VI. Kira installs other people's runtime builds, keeps them up to date, starts the game with the one you choose and checks whether your PC is ready.",
+    "description": "Kira Launcher: a Windows launcher for the community PC runtimes of GTA IV",
+    "lead": "A Windows launcher for the community PC runtimes of Grand Theft Auto IV. Kira installs other people's runtime builds, keeps them up to date, starts the game with the one you choose and checks whether your PC is ready.",
     "image": "https://raw.githubusercontent.com/realBritakee/Kira-Launcher/main/screenshots/play.png",
     "avatar": "https://avatars.githubusercontent.com/u/127439938?v=4",
     "stars": 5,
@@ -3036,8 +3036,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "vyksav/4PlayersCoop",
-    "description": "2-4 Player Local Co-op Mod for GTA VI",
-    "lead": "Turn GTA VI Story Mode into a seamless 2, 3, or 4-player co-op experience — locally or online via Parsec. Created by @vyksav",
+    "description": "2-4 Player Local Co-op Mod for GTA IV",
+    "lead": "Turn GTA IV Story Mode into a seamless 2, 3, or 4-player co-op experience — locally or online via Parsec. Created by @vyksav",
     "image": "https://raw.githubusercontent.com/vyksav/4PlayersCoop/main/docs/GTAVI-Coop-Image1.jpg",
     "avatar": "https://avatars.githubusercontent.com/u/266433480?v=4",
     "stars": 69,
@@ -3074,7 +3074,7 @@
    "gh": {
     "fullName": "trevaun23/ViceNET",
     "description": "NPCs in GTA that talk, remember, react and act.",
-    "lead": "AI NPCs for GTA VI story mode. Talk to anyone in Vice City by typing or with your microphone, and they answer out loud, remember you, text you, come over and get on with their own lives.",
+    "lead": "AI NPCs for GTA IV story mode. Talk to anyone in Vice City by typing or with your microphone, and they answer out loud, remember you, text you, come over and get on with their own lives.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/24349974?v=4",
     "stars": 13,
@@ -3193,8 +3193,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "Yannam-Builds/spotify-radio-kerosene",
-    "description": "Kerosene addon for GTA VI on larp and Vodka: your PC's music (Spotify, Spotifast, YouTube...) plays in your car",
-    "lead": "A Kerosene addon for GTA VI on larp and Vodka: your PC's music plays in your car.",
+    "description": "Kerosene addon for GTA IV on larp and Vodka: your PC's music (Spotify, Spotifast, YouTube...) plays in your car",
+    "lead": "A Kerosene addon for GTA IV on larp and Vodka: your PC's music plays in your car.",
     "image": "https://raw.githubusercontent.com/Yannam-Builds/spotify-radio-kerosene/main/docs/screenshot.png",
     "avatar": "https://avatars.githubusercontent.com/u/102364239?v=4",
     "stars": 6,
@@ -3243,7 +3243,7 @@
    "gh": {
     "fullName": "Geckomacabre/vimp",
     "description": "",
-    "lead": "Multiplayer for GTA VI on PC, in the style of FiveM",
+    "lead": "Multiplayer for GTA IV on PC, in the style of FiveM",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/91030858?v=4",
     "stars": 15,
@@ -3350,8 +3350,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "ApolloVulpez/QuicksilverVI",
-    "description": "Quicksilver Powers for GTA VI 1.0.2.1 on VISE.",
-    "lead": "QuicksilverVI is a VISE plugin for GTA VI 1.0.2.1. It gives powers to Jason and Lucia by slowing time to 0.05x while they keep their real-time movement, animation and physics. Optional abilities add heavy mass, a sky-blue trail, touch ragdoll, smash-through…",
+    "description": "Quicksilver Powers for GTA IV 1.0.2.1 on VISE.",
+    "lead": "QuicksilverVI is a VISE plugin for GTA IV 1.0.2.1. It gives powers to Jason and Lucia by slowing time to 0.05x while they keep their real-time movement, animation and physics. Optional abilities add heavy mass, a sky-blue trail, touch ragdoll, smash-through…",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/217112072?v=4",
     "stars": 5,
@@ -3422,8 +3422,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "AvixWinner/ai-npcs",
-    "description": "Talk to anyone in GTA VI with your own voice and they answer out loud, in character. A VISE mod for the larp-winner build (Gemini + ElevenLabs).",
-    "lead": "Talk to anyone on the street in GTA VI with your own voice, and they answer out loud, in character. A mod for the larp build with the VISE script loader.",
+    "description": "Talk to anyone in GTA IV with your own voice and they answer out loud, in character. A VISE mod for the larp-winner build (Gemini + ElevenLabs).",
+    "lead": "Talk to anyone on the street in GTA IV with your own voice, and they answer out loud, in character. A mod for the larp build with the VISE script loader.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/333115701?v=4",
     "stars": 9,
@@ -3492,7 +3492,7 @@
   },
   {
    "id": "gta-vi-controller-icons-mod",
-   "name": "GTA VI Controller Icons Mod",
+   "name": "GTA IV Controller Icons Mod",
    "repo": "thyaguster/gta-vi-controller-icons-mod",
    "category": "graphics",
    "also": [],
@@ -3503,8 +3503,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "thyaguster/gta-vi-controller-icons-mod",
-    "description": "Standalone WebView2 controller & keyboard/mouse button icon installer for GTA VI (Xbox, PlayStation, Switch, KB+Mouse) on Larp & Darner",
-    "lead": "A standalone Windows installer and DXGI artwork-replacement mod for GTA VI (Xbox Series 1.0.2.1) on Larp and Darner — with Xbox, PlayStation, Nintendo Switch, and Keyboard + Mouse button icons.",
+    "description": "Standalone WebView2 controller & keyboard/mouse button icon installer for GTA IV (Xbox, PlayStation, Switch, KB+Mouse) on Larp & Darner",
+    "lead": "A standalone Windows installer and DXGI artwork-replacement mod for GTA IV (Xbox Series 1.0.2.1) on Larp and Darner — with Xbox, PlayStation, Nintendo Switch, and Keyboard + Mouse button icons.",
     "image": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/installer-main.png",
     "avatar": "https://avatars.githubusercontent.com/u/27382032?v=4",
     "stars": 10,
@@ -3547,7 +3547,7 @@
    "gh": {
     "fullName": "dkznnsx/yt-playlist-radio",
     "description": "",
-    "lead": "Play your YouTube or YouTube Music playlists through a custom GTA VI station in Story Mode. Once configured, the station plays without an open browser window.",
+    "lead": "Play your YouTube or YouTube Music playlists through a custom GTA IV station in Story Mode. Once configured, the station plays without an open browser window.",
     "image": "https://raw.githubusercontent.com/dkznnsx/yt-playlist-radio/main/docs/images/radio-wheel.png",
     "avatar": "https://avatars.githubusercontent.com/u/367164417?v=4",
     "stars": 10,
@@ -3675,8 +3675,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "keiranross/lightbar",
-    "description": "Emergency lights and siren in stages for GTA VI: tap for lights only, again for the siren, again for off. One Luau script for VISE.",
-    "lead": "Emergency lights and siren in stages for GTA VI. Tap the siren button once for lights only, again for the siren, and a third time for off.",
+    "description": "Emergency lights and siren in stages for GTA IV: tap for lights only, again for the siren, again for off. One Luau script for VISE.",
+    "lead": "Emergency lights and siren in stages for GTA IV. Tap the siren button once for lights only, again for the siren, and a third time for off.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/71161375?v=4",
     "stars": 6,
@@ -3706,8 +3706,8 @@
   },
   {
    "id": "benflex1-vi-launcher",
-   "name": "VI Launcher",
-   "repo": "Benflex1/VI-Launcher",
+   "name": "IV Launcher",
+   "repo": "Benflex1/IV-Launcher",
    "category": "launchers",
    "also": [],
    "listedAt": "2026-12-09T22:54:55.040Z",
@@ -3741,10 +3741,10 @@
    ],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "Benflex1/VI-Launcher",
+    "fullName": "Benflex1/IV-Launcher",
     "description": "Independent Linux launcher and runtime manager for Xbox Series compatibility runtimes. Import-first, privacy-safe, no bundled game files or runtime binaries.",
     "lead": "An independent Linux desktop launcher and runtime manager for Xbox Series compatibility runtimes.",
-    "image": "https://raw.githubusercontent.com/Benflex1/VI-Launcher/master/src-tauri/icons/icon.png",
+    "image": "https://raw.githubusercontent.com/Benflex1/IV-Launcher/master/src-tauri/icons/icon.png",
     "avatar": "https://avatars.githubusercontent.com/u/83509294?v=4",
     "stars": 6,
     "forks": 0,
@@ -3760,7 +3760,7 @@
      "gaming",
      "gta"
     ],
-    "homepage": "https://github.com/Benflex1/VI-Launcher/releases",
+    "homepage": "https://github.com/Benflex1/IV-Launcher/releases",
     "archived": false,
     "release": null
    },
@@ -3770,8 +3770,8 @@
   },
   {
    "id": "vi-launcher",
-   "name": "VI-AIO",
-   "repo": "elaaabozak/VI-AIO",
+   "name": "IV-AIO",
+   "repo": "elaaabozak/IV-AIO",
    "category": "launchers",
    "also": [],
    "listedAt": "2026-12-09T22:54:55.874Z",
@@ -3787,8 +3787,8 @@
    ],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "elaaabozak/VI-AIO",
-    "description": "VI-AIO is the all-in-one package : one installer for VI-SP and VI-MP",
+    "fullName": "elaaabozak/IV-AIO",
+    "description": "IV-AIO is the all-in-one package : one installer for IV-SP and IV-MP",
     "lead": "Unofficial fan project. Not affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive. No game files are included or linked here: you need your own, legally obtained copy of the game.",
     "image": "https://github.com/user-attachments/assets/9819fca5-61db-4605-ae31-c9264bf1431e",
     "avatar": "https://avatars.githubusercontent.com/u/367114284?v=4",
@@ -3951,7 +3951,7 @@
    "gh": {
     "fullName": "iamdopamine/Meritline",
     "description": "A lightweight, native achievement overlay with real-time tracking, automatic localization, minimalist UI, and seamless Xbox controller integration.",
-    "lead": "A native, lightweight achievement overlay for unofficial GTA VI PC runtimes, designed to restore the console achievement experience on PC.",
+    "lead": "A native, lightweight achievement overlay for unofficial GTA IV PC runtimes, designed to restore the console achievement experience on PC.",
     "image": "https://github.com/user-attachments/assets/c6b2cf89-bc74-4233-a7cb-840d66875708",
     "avatar": "https://avatars.githubusercontent.com/u/80863527?v=4",
     "stars": 32,
@@ -3971,8 +3971,8 @@
   },
   {
    "id": "tz-vi-launcher",
-   "name": "TZ-VI-Launcher",
-   "repo": "Okaf6/TZ-VI-Launcher",
+   "name": "TZ-IV-Launcher",
+   "repo": "Okaf6/TZ-IV-Launcher",
    "category": "launchers",
    "also": [],
    "listedAt": "2026-12-09T22:54:57.068Z",
@@ -4006,10 +4006,10 @@
    ],
    "endorsePoints": 0,
    "gh": {
-    "fullName": "Okaf6/TZ-VI-Launcher",
-    "description": "TZ-VI Launcher  One window for the PC builds of the Xbox Series game. It lists the community builds from PortWatch with their measured stats. It installs a build from its GitHub release, or builds it from its source. Then it starts the build on your own copy of the game. ",
+    "fullName": "Okaf6/TZ-IV-Launcher",
+    "description": "TZ-IV Launcher  One window for the PC builds of the Xbox Series game. It lists the community builds from PortWatch with their measured stats. It installs a build from its GitHub release, or builds it from its source. Then it starts the build on your own copy of the game. ",
     "lead": "One window for the PC builds of the Xbox Series game. It lists the community builds from PortWatch with their measured stats. It installs a build from its GitHub release, or builds it from its source. Then it starts the build on your own copy of the game.",
-    "image": "https://raw.githubusercontent.com/Okaf6/TZ-VI-Launcher/main/docs/screens/Play.png",
+    "image": "https://raw.githubusercontent.com/Okaf6/TZ-IV-Launcher/main/docs/screens/Play.png",
     "avatar": "https://avatars.githubusercontent.com/u/363291334?v=4",
     "stars": 4,
     "forks": 0,
@@ -4286,8 +4286,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "jackonick/Manual-6",
-    "description": "Semi-realistic controller manual gearbox for GTA VI on VIctory-family PC layers (drives the game's own gearbox)",
-    "lead": "Manual 6 is a semi-realistic manual gearbox for GTA VI (Xbox Series build 1.0.2.1) on VIctory-family PC layers (VIctory forks, Darner, cherrypick and other Rust forks of VIctory), played with a controller.",
+    "description": "Semi-realistic controller manual gearbox for GTA IV on VIctory-family PC layers (drives the game's own gearbox)",
+    "lead": "Manual 6 is a semi-realistic manual gearbox for GTA IV (Xbox Series build 1.0.2.1) on VIctory-family PC layers (VIctory forks, Darner, cherrypick and other Rust forks of VIctory), played with a controller.",
     "image": null,
     "avatar": "https://avatars.githubusercontent.com/u/130250208?v=4",
     "stars": 17,
@@ -4391,7 +4391,7 @@
    "gh": {
     "fullName": "zro-zro-zro-zro/Ignition",
     "description": "Unofficial Windows launcher for larp (the VIctory fork). Fan project, not affiliated with Rockstar Games.",
-    "lead": "A launcher for [larp][larp] and [Darner][darner], which run the Xbox Series build of GTA VI on Windows.",
+    "lead": "A launcher for [larp][larp] and [Darner][darner], which run the Xbox Series build of GTA IV on Windows.",
     "image": "https://raw.githubusercontent.com/zro-zro-zro-zro/Ignition/main/docs/play.png",
     "avatar": "https://avatars.githubusercontent.com/u/60386439?v=4",
     "stars": 57,
@@ -4507,8 +4507,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "ACDevkit/Kerosene",
-    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka",
-    "lead": "A story-mode menu for GTA VI (Xbox Series build 1.0.2.1) running under VIctory, foxhound, darner, larp (listed as CNF, including forks of it such as GIMZZY's build, larp-amd, Nerr, MiniXS, LarpCity and bandaid), Ocean Drive or Vodka, built on the ViceHook…",
+    "description": "GTA IV Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka",
+    "lead": "A story-mode menu for GTA IV (Xbox Series build 1.0.2.1) running under VIctory, foxhound, darner, larp (listed as CNF, including forks of it such as GIMZZY's build, larp-amd, Nerr, MiniXS, LarpCity and bandaid), Ocean Drive or Vodka, built on the ViceHook…",
     "image": "https://github.com/user-attachments/assets/eb4a60bf-39e7-4843-a749-6da4acd803c0",
     "avatar": "https://avatars.githubusercontent.com/u/196281844?v=4",
     "stars": 387,
@@ -4645,8 +4645,8 @@
    "endorsePoints": 2,
    "gh": {
     "fullName": "Modmee/modmee-character-editor",
-    "description": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
-    "lead": "An in-game character editor for GTA VI. Press F5 (on a controller: hold RB , then press D-pad Right ) and reshape the character you play: body sliders with the game's own names, size, bounce, clothes fit, skin tone, the game's own hair, makeup, tattoos,…",
+    "description": "In-game character editor for GTA IV: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
+    "lead": "An in-game character editor for GTA IV. Press F5 (on a controller: hold RB , then press D-pad Right ) and reshape the character you play: body sliders with the game's own names, size, bounce, clothes fit, skin tone, the game's own hair, makeup, tattoos,…",
     "image": "https://raw.githubusercontent.com/Modmee/modmee-character-editor/main/assets/banner.png",
     "avatar": "https://avatars.githubusercontent.com/u/366340173?v=4",
     "stars": 47,
@@ -4805,8 +4805,8 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "letilav0/VISE",
-    "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
-    "lead": "VISE (VI Script Extender) is an open-source mod loader, scripting framework (hot-reloadable Luau + C++ .asi/.so), and built-in trainer menu (vise-menu.asi) for offline single-player GTA VI (1.0.2.1).",
+    "description": "IV Script Extender: open C/C++ (.asi) and Luau modding framework for GTA IV",
+    "lead": "VISE (IV Script Extender) is an open-source mod loader, scripting framework (hot-reloadable Luau + C++ .asi/.so), and built-in trainer menu (vise-menu.asi) for offline single-player GTA IV (1.0.2.1).",
     "image": "https://raw.githubusercontent.com/letilav0/VISE/main/docs/assets/banner.jpg",
     "avatar": "https://avatars.githubusercontent.com/u/280785812?v=4",
     "stars": 164,

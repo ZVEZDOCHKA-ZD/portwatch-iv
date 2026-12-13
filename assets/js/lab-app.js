@@ -399,7 +399,7 @@ function renderBuilds() {
 // Flagging a build: why, plus an optional note. It goes to staff, never to the public channels.
 const FLAG_CHOICES = {
   fake: 'Fake or a joke', copy: 'A copy of another build', lure: 'Malware or a download lure',
-  'not-gta': 'Not a GTA VI build', dead: 'Abandoned or broken repository',
+  'not-gta': 'Not a GTA IV build', dead: 'Abandoned or broken repository',
 };
 const flagDlg = document.createElement('dialog');
 flagDlg.className = 'lab-done lab-flag';

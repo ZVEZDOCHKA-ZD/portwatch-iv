@@ -56,7 +56,7 @@ if (!TOKEN || !GUILD) { console.error('Set FLUXER_BOT_TOKEN and FLUXER_GUILD_ID.
 
 const RULE = 'Test at **1440p upscaled to 4K**: a **3840×2160 output**, rendered at 2560×1440 with **DLSS or FSR on Quality, XeSS on Ultra Quality**, or the game\'s own upscaler at a 67% render scale. No 4K screen? Turn on DSR (NVIDIA) or VSR (AMD): type `!4k` for how. No driver upscaling (RSR, NIS) and **no frame generation** of any kind (DLSS FG, FSR FG, AFMF, Smooth Motion, Lossless Scaling). Reports that break this are refused, and hidden frame generation stands out against every other card like yours. **Ray tracing** can be on or off, but say which: the two are scored separately, and only RT on can reach full Series X parity.';
 const HELP = [
-  '**PortWatch Lab**: community testing for GTA VI PC builds.',
+  '**PortWatch Lab**: community testing for GTA IV PC builds.',
   `• \`!report [build]\`: report how a build ran on your PC → ${SITE}/lab/#report`,
   `• \`!specs\`: add your PC (needed for the Tester role) → ${SITE}/lab/#specs`,
   `• \`!nominate\`: put a build forward (Trusted Testers) → ${SITE}/lab/#nominate`,
